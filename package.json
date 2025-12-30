@@ -1,0 +1,20 @@
+{
+  "name": "mern-blog",
+  "version": "1.0.0",
+  "description": "MERN Blog Application",
+  "main": "index.js",
+  "scripts": {
+    "client": "cd Client && npm start",
+    "server": "cd Server && npm run dev",
+    "install-client": "cd Client && npm install",
+    "install-server": "cd Server && npm install",
+    "install-all": "npm run install-client && npm run install-server",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["mern", "blog", "react", "express", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
